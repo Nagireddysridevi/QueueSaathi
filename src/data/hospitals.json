@@ -1,0 +1,194 @@
+{
+  "hospital": {
+    "name": "QueueSaathi Demo Government Hospital",
+    "emergencyNumber": "108"
+  },
+  "departments": [
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "icon": "♥",
+      "floor": "3rd floor",
+      "counter": "Registration C · Counter 08",
+      "route": "Take the lift near the main lobby to level 3. Turn left; follow the red heart signs.",
+      "token": "Collect a cardiology token at Counter 08 after registration.",
+      "queue": "About 20–30 minutes",
+      "keys": [
+        "cardiology",
+        "heart",
+        "cardio",
+        "గుండె",
+        "కార్డియాలజీ",
+        "हृदय",
+        "दिल",
+        "हृदय रोग",
+        "heart doctor",
+        "heart pain",
+        "naaku heart",
+        "mujhe heart"
+      ],
+      "tokenNumber": "A025",
+      "peopleAhead": 5
+    },
+    {
+      "id": "general",
+      "name": "General Medicine",
+      "icon": "✚",
+      "floor": "2nd floor",
+      "counter": "Registration A · Counter 03",
+      "route": "Take the stairs or lift to level 2. The clinic is straight ahead on the right.",
+      "token": "Get your general OPD token at Counter 03.",
+      "queue": "About 15–25 minutes",
+      "keys": [
+        "general medicine",
+        "general",
+        "physician",
+        "opd",
+        "జనరల్ మెడిసిన్",
+        "సాధారణ వైద్యం",
+        "सामान्य चिकित्सा",
+        "जनरल"
+      ],
+      "tokenNumber": "M014",
+      "peopleAhead": 3
+    },
+    {
+      "id": "ortho",
+      "name": "Orthopaedics",
+      "icon": "🦴",
+      "floor": "2nd floor",
+      "counter": "Registration B · Counter 05",
+      "route": "On level 2, turn right from the lift and follow the blue bone signs.",
+      "token": "Take an orthopaedics token from Counter 05.",
+      "queue": "About 25–40 minutes",
+      "keys": [
+        "orthopaedics",
+        "orthopedic",
+        "ortho",
+        "bone",
+        "ఆర్థోపెడిక్స్",
+        "ఎముక",
+        "हड्डी",
+        "अस्थि",
+        "ऑर्थो"
+      ],
+      "tokenNumber": "O012",
+      "peopleAhead": 3
+    },
+    {
+      "id": "paediatrics",
+      "name": "Paediatrics",
+      "icon": "♧",
+      "floor": "1st floor",
+      "counter": "Registration A · Counter 02",
+      "route": "Go to level 1; children’s clinic is beside the family waiting area.",
+      "token": "Ask Counter 02 for a paediatrics token.",
+      "queue": "About 10–20 minutes",
+      "keys": [
+        "paediatric",
+        "pediatric",
+        "children",
+        "child clinic",
+        "పిల్లల",
+        "శిశు",
+        "बाल रोग",
+        "बच्चों"
+      ],
+      "tokenNumber": "P007",
+      "peopleAhead": 3
+    },
+    {
+      "id": "gynae",
+      "name": "Gynaecology",
+      "icon": "✿",
+      "floor": "2nd floor",
+      "counter": "Registration C · Counter 07",
+      "route": "Take the lift to level 2 and follow the purple signs to the women’s clinic.",
+      "token": "Collect a gynaecology token at Counter 07.",
+      "queue": "About 20–35 minutes",
+      "keys": [
+        "gynaecology",
+        "gynecology",
+        "women clinic",
+        "pregnancy clinic",
+        "గైనకాలజీ",
+        "మహిళల",
+        "स्त्री रोग",
+        "महिला"
+      ],
+      "tokenNumber": "G008",
+      "peopleAhead": 3
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "icon": "✚",
+      "floor": "Ground floor",
+      "counter": "Pharmacy · Window 1",
+      "route": "From the main entrance, walk past registration. Pharmacy is on your left.",
+      "token": "Show your hospital prescription at Window 1.",
+      "queue": "About 5–15 minutes",
+      "keys": [
+        "pharmacy",
+        "medicine counter",
+        "medicines",
+        "ఫార్మసీ",
+        "మందులు",
+        "दवा",
+        "फार्मेसी",
+        "औषधि"
+      ],
+      "tokenNumber": "RX04",
+      "peopleAhead": 3
+    },
+    {
+      "id": "lab",
+      "name": "Laboratory",
+      "icon": "⚗",
+      "floor": "Ground floor",
+      "counter": "Lab registration · Counter 11",
+      "route": "Near the main lobby, follow the yellow signs to the lab collection area.",
+      "token": "Register at Counter 11 before sample collection.",
+      "queue": "About 10–20 minutes",
+      "keys": [
+        "lab",
+        "laboratory",
+        "blood test",
+        "testing",
+        "ల్యాబ్",
+        "ప్రయోగశాల",
+        "जांच",
+        "लैब",
+        "परीक्षण"
+      ],
+      "tokenNumber": "L033",
+      "peopleAhead": 3
+    },
+    {
+      "id": "emergency",
+      "name": "Emergency",
+      "icon": "!",
+      "floor": "Ground floor · 24/7",
+      "counter": "Emergency triage · Entrance 2",
+      "route": "Use the red Emergency entrance on the right side of the main gate. Tell the triage desk you need urgent help.",
+      "token": "Staff will guide you at the emergency triage desk.",
+      "queue": "Please alert staff immediately",
+      "keys": [
+        "emergency",
+        "urgent",
+        "ambulance",
+        "accident",
+        "emergency room",
+        "ఎమర్జెన్సీ",
+        "అత్యవసర",
+        "అంబులెన్స్",
+        "आपातकाल",
+        "इमरजेंसी",
+        "दुर्घटना",
+        "तत्काल"
+      ],
+      "tokenNumber": "ER01",
+      "peopleAhead": 3
+    }
+  ]
+}
